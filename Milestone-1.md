@@ -43,4 +43,4 @@ For milestone 2, we should have the outcome for the first research question, whi
 - Finding the blog skeleton.
 
 # Questions for TAa
-Add here some questions you have for us, in general or project-specific.
+- Which technology do you recommend in order to create a blog representation for our user story?
