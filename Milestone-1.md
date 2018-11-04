@@ -42,4 +42,4 @@ The database is composed of alimentary products that are consumed around the wor
 - Finding the blog skeleton.
 
 # Questions for TAa
-Add here some questions you have for us, in general or project-specific.
+- Which technology do you recommend in order to create a blog representation for our user story?
