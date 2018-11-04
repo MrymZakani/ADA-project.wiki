@@ -5,10 +5,10 @@ At an era where more and more ecological questions are risen, it seems that Euro
 
 
 # Research questions
-* Where are the products we consume in our everyday life coming from?
+1) Where are the products we consume in our everyday life coming from?
     * Which countries produce the primary resources (ground ingredients) consumed in Switzerland?
     * Which countries manufacture most of the products consumed in Switzerland?
-* Is there a trend over time to consume more local products? 
+2) Is there a trend over time to consume more local products? 
     * Are new products mostly using primary resources from Switzerland? Or from other countries inside Europe?
     * Are new products mostly manufactured in Switzerland? Or from other countries inside Europe?
     * Is there a trend over time to local products to promote their origin?
